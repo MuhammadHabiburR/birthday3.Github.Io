@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Georgia,"Times New Roman",serif;
+  background:linear-gradient(135deg,#160b1d,#3b132c,#7b234f);
+  color:#fff; min-height:100vh; overflow-x:hidden;
+}
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-40px;font-size:20px;animation:float 7s linear infinite;opacity:.7}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.cover{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:30px;position:relative;z-index:1;
+}
+.card{
+  width:min(700px,92vw);padding:48px 28px;border:1px solid rgba(255,255,255,.2);
+  border-radius:28px;background:rgba(255,255,255,.09);backdrop-filter:blur(14px);
+  box-shadow:0 20px 70px rgba(0,0,0,.35);
+}
+.small{letter-spacing:4px;text-transform:uppercase;font-size:12px;opacity:.75}
+h1{font-size:clamp(42px,10vw,78px);margin:18px 0 8px}
+.name{color:#ffb4d2;text-shadow:0 0 25px rgba(255,130,180,.5)}
+.subtitle{font-size:20px;line-height:1.7;opacity:.9}
+.btn{
+  margin-top:30px;border:0;border-radius:999px;padding:15px 28px;
+  background:#ff6fa9;color:white;font-size:16px;cursor:pointer;
+  box-shadow:0 8px 25px rgba(255,70,140,.35);transition:.25s;
+}
+.btn:hover{transform:translateY(-3px);background:#ff85b7}
+section{position:relative;z-index:1;padding:80px 20px}
+.message{
+  max-width:720px;margin:auto;background:rgba(255,255,255,.08);
+  border-radius:26px;padding:40px 30px;line-height:2;font-size:18px;
+  border:1px solid rgba(255,255,255,.15)
+}
+.message h2{text-align:center;color:#ffb4d2;margin-bottom:25px;font-size:32px}
+.message p{margin-bottom:18px}
+.signature{text-align:right;color:#ffc3dc;font-style:italic;margin-top:30px}
+.gallery{
+  max-width:900px;margin:35px auto 0;display:grid;
+  grid-template-columns:repeat(3,1fr);gap:14px
+}
+.photo{
+  aspect-ratio:1/1;border-radius:20px;background:rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  overflow:hidden;border:1px solid rgba(255,255,255,.15);color:#f8bfd6
+}
+.photo img{width:100%;height:100%;object-fit:cover}
+footer{text-align:center;padding:40px 20px;position:relative;z-index:1;opacity:.7}
+@media(max-width:600px){.gallery{grid-template-columns:1fr}.message{padding:30px 22px;font-size:16px}}
+</style>
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<main>
+  <section class="cover">
+    <div class="card">
+      <div class="small">Ada sesuatu untukmu...</div>
+      <h1>Happy Birthday,<br><span class="name"> Azzahra Imani Putri Sanjaya❤️</span></h1>
+      <p class="subtitle">
+        Hari ini bukan sekadar tentang bertambahnya usia.<br>
+        Hari ini adalah tentang merayakan hadirnya seseorang<br>
+        yang begitu berarti.
+      </p>
+      <button class="btn" onclick="document.getElementById('pesan').scrollIntoView()">Buka Pesanku 💌</button>
+    </div>
+  </section>
+
+  <section id="pesan">
+    <div class="message">
+      <h2>Untuk Kamu 🤍</h2>
+      <p>
+        Selamat ulang tahun untuk seseorang yang berhasil membuat
+        hari-hari biasa terasa sedikit lebih istimewa.
+      </p>
+      <p>
+        Aku mungkin tidak selalu pandai mengungkapkan apa yang ada
+        di dalam hati. Tapi di hari spesialmu ini, aku ingin kamu tahu
+        bahwa aku bersyukur pernah dipertemukan denganmu.
+      </p>
+      <p>
+        Semoga di usia yang baru ini, langkahmu selalu dipertemukan
+        dengan hal-hal baik. Semoga apa yang kamu perjuangkan perlahan
+        menemukan jalannya, dan semoga senyum yang kamu punya tidak
+        pernah kehilangan alasannya.
+      </p>
+      <p>
+        Dan kalau suatu hari nanti kamu merasa dunia terlalu berat,
+        semoga kamu selalu ingat bahwa ada seseorang yang ingin melihatmu
+        baik-baik saja, bahagia, dan terus menjadi versi terbaik dari dirimu.
+      </p>
+      <p>
+        Terima kasih karena sudah menjadi kamu.
+        Tidak perlu menjadi siapa-siapa untuk menjadi berharga.
+        Cukup menjadi dirimu sendiri, karena menurutku,
+        itu sudah lebih dari cukup.
+      </p>
+      <p>
+        Sekali lagi, selamat ulang tahun.
+        Semoga tahun ini menjadi salah satu halaman terindah
+        dalam cerita hidupmu. ✨
+      </p>
+      <p>
+        untuk ulang tahun sebagai hadiah bagaimana kalau kutraktir malatang.
+      </p>
+      <div class="signature">— Dari seseorang ❤️</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="message">
+      <h2> orang yang berbahagia 📸</h2>
+      <div class="gallery">
+        <div class="photo">Foto 1<br>Tambahkan fotomu di sini</div>
+        <div class="photo">Foto 2<br>Tambahkan fotomu di sini</div>
+        <div class="photo">Foto 3<br>Tambahkan fotomu di sini</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Made with love ❤️</footer>
+
+<script>
+const box=document.getElementById("hearts");
+const symbols=["❤","♡","✨","💗"];
+setInterval(()=>{
+  const h=document.createElement("div");
+  h.className="heart";
+  h.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  h.style.left=Math.random()*100+"vw";
+  h.style.fontSize=(14+Math.random()*24)+"px";
+  h.style.animationDuration=(5+Math.random()*5)+"s";
+  box.appendChild(h);
+  setTimeout(()=>h.remove(),10000);
+},450);
+</script>
+</body>
+</html>
